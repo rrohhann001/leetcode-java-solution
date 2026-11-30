@@ -2,13 +2,13 @@ class Solution {
     public int countKDifference(int[] nums, int k) {
         //ye optimize karna hai
         //ye meri approch nahi hai thodi bohut samajh mai aayi hai dobara dekhna hai
-        int[] arr=new int[201];
+        int[] arr=new int[101];
         for(int i=0;i<nums.length;i++){
             arr[nums[i]]++;
         }
 
         int ans=0;
-        for(int i=k+1;i<201;i++){
+        for(int i=k+1;i<101;i++){
             ans+=arr[i]*arr[i-k];
         }
         return ans;
