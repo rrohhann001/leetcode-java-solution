@@ -16,10 +16,13 @@ class Solution {
         int[] result=new int[set2.size()];
         int i=0;
         //ye new cheez hai
-        Iterator<Integer> it=set2.iterator();
-        while(it.hasNext()){
-            result[i]=it.next();
-            i++;
+        // Iterator<Integer> it=set2.iterator();
+        // while(it.hasNext()){
+        //     result[i]=it.next();
+        //     i++;
+        // }
+        for (int num : set2) {
+            result[i++] = num;
         }
         return result;
 
