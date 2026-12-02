@@ -8,11 +8,11 @@ class Solution {
         for(int j=0;j<nums.length;j++){
             if(nums[j]==val){
                 nums[i]=nums[j];
-                i--;
             } else{
                 nums[i]=nums[j];
+                i++;
             }
-            i++;
+            
             
         }
 
