@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0086-partition-list) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0148-sort-list) |
@@ -670,4 +673,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0319-bulb-switcher) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
