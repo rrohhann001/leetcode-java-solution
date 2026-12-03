@@ -1,15 +1,22 @@
 class Solution {
     public int bulbSwitch(int n) {
-        int count=0;
-        int i=1;
-        while(i<=n){
-            int temp=(int)Math.sqrt(i);
-            if(temp*temp==i){
-                count++;
-            }
-            i++;
-        }
-        return count;
+        return (int)Math.sqrt(n);
+
+
+
+
+
+        //ye bhi brute force hai {TC=O(n), SC=O(n)}
+        // int count=0;
+        // int i=1;
+        // while(i<=n){
+        //     int temp=(int)Math.sqrt(i);
+        //     if(temp*temp==i){
+        //         count++;
+        //     }
+        //     i++;
+        // }
+        // return count;
 
 
 
