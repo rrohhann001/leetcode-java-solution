@@ -3,7 +3,7 @@ class Solution {
         StringBuilder s2=new StringBuilder();
         int n=s.length();
         for(int i=0;i<words.length;i++){
-            if(s2.length()==n){
+            if(s2.length()>=n){
                 break;
             }
             int j=0;
