@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2351-first-letter-to-appear-twice](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2351-first-letter-to-appear-twice) |
 | [2399-check-distances-between-same-letters](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2399-check-distances-between-same-letters) |
+| [2810-faulty-keyboard](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2810-faulty-keyboard) |
 | [2942-find-words-containing-character](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2942-find-words-containing-character) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/rrohhann001/leetcode-java-solution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/rrohhann001/leetcode-java-solution/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
@@ -647,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2460-apply-operations-to-an-array](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2460-apply-operations-to-an-array) |
+| [2810-faulty-keyboard](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2810-faulty-keyboard) |
 | [3360-stone-removal-game](https://github.com/rrohhann001/leetcode-java-solution/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rrohhann001/leetcode-java-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Timsort
