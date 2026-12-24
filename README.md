@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0645-set-mismatch) |
 | [0767-reorganize-string](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0767-reorganize-string) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0394-decode-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0412-fizz-buzz) |
+| [0500-keyboard-row](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0500-keyboard-row) |
 | [0541-reverse-string-ii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0686-repeated-string-match](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0686-repeated-string-match) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0628-maximum-product-of-three-numbers) |
