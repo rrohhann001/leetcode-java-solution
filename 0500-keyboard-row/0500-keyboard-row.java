@@ -21,8 +21,7 @@ class Solution {
             i++;
         }
 
-        String[] temp=new String[words.length];
-        int k=0;
+        List<String> result=new ArrayList<>();
         for(String str:words){
             int j=0;
             if(set1.contains(str.charAt(j))){
@@ -34,8 +33,7 @@ class Solution {
                 }
 
                 if(j==str.length()){
-                    temp[k]=str;
-                    k++;
+                    result.add(str);
                 }
             }
             else if(set2.contains(str.charAt(j))){
@@ -47,8 +45,7 @@ class Solution {
                 }
 
                 if(j==str.length()){
-                    temp[k]=str;
-                    k++;
+                    result.add(str);
                 }
             }
             else{
@@ -60,19 +57,11 @@ class Solution {
                 }
 
                 if(j==str.length()){
-                    temp[k]=str;
-                    k++;
+                    result.add(str);
                 }
             }
         }
-
-        String[] result=new String[k];
-        i=0;
-        while(i<k){
-            result[i]=temp[i];
-            i++;
-        }
-        return result;
+        return result.toArray(new String[0]);
         
     }
 }
