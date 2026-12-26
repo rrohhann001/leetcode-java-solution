@@ -1,17 +1,40 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
 
-        //approch first optimize
-        Set<Integer> set=new HashSet<>();
+        //second approch copied hai TC=O(n) SC=O(1)
+        boolean[] arr=new boolean[101];
         for(int num:bulbs){
-            if(!set.add(num)){
-                set.remove(num);
-            }
+            arr[num]=!arr[num]; //number vale index par (false) ko true kare ke store
         }
 
-        List<Integer> result=new ArrayList<>(set);
-        Collections.sort(result);
+        // ye ab sort mai hi store hoga
+        List<Integer> result=new ArrayList<>();
+        for(int i=1;i<arr.length;i++){
+            if(arr[i]){
+                result.add(i);
+            }
+        }
         return result;
+
+
+
+
+
+
+
+
+
+        //approch 1 first optimize
+        // Set<Integer> set=new HashSet<>();
+        // for(int num:bulbs){
+        //     if(!set.add(num)){  // already on -> turn it off
+        //         set.remove(num);
+        //     }
+        // }
+
+        // List<Integer> result=new ArrayList<>(set);
+        // Collections.sort(result);
+        // return result;
 
 
         //meri first approch ishi ko optimeze karta hun
