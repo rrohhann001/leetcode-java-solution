@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/rrohhann001/leetcode-java-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rrohhann001/leetcode-java-solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2261-k-divisible-elements-subarrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2261-k-divisible-elements-subarrays) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2351-first-letter-to-appear-twice](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2351-first-letter-to-appear-twice) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2261-k-divisible-elements-subarrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2261-k-divisible-elements-subarrays) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2389-longest-subsequence-with-limited-sum) |
@@ -611,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0014-longest-common-prefix) |
+| [2261-k-divisible-elements-subarrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2261-k-divisible-elements-subarrays) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -687,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/1952-three-divisors) |
+| [2261-k-divisible-elements-subarrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2261-k-divisible-elements-subarrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Primality Test
 |  |
@@ -771,4 +775,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rrohhann001/leetcode-java-solution/tree/master/0075-sort-colors) |
+## Rolling Hash
+|  |
+| ------- |
+| [2261-k-divisible-elements-subarrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2261-k-divisible-elements-subarrays) |
+## Hash Function
+|  |
+| ------- |
+| [2261-k-divisible-elements-subarrays](https://github.com/rrohhann001/leetcode-java-solution/tree/master/2261-k-divisible-elements-subarrays) |
 <!---LeetCode Topics End-->
