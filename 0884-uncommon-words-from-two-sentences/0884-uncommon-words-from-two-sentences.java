@@ -23,11 +23,13 @@ class Solution {
             }
         }
 
-        String[] ans=new String[result.size()];
-        for(int i=0;i<result.size();i++){
-            ans[i]=result.get(i);
-        }
-        return ans;
+        // String[] ans=new String[result.size()];
+        // for(int i=0;i<result.size();i++){
+        //     ans[i]=result.get(i);
+        // }
+        // return ans;
+
+        return result.toArray(new String[result.size()]);
 
 
         
